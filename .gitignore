@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.vs/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
